@@ -191,4 +191,5 @@ Dashboard → Logout
 - Optional soft background music for dashboard/home screen
 
 ---
-![InventraX Screenshot](image.png)
+## UML Diagram
+![UML Diagram](E:\New folder\inventory_management\uml_diagram.png)
