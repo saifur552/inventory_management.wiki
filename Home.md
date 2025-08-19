@@ -193,3 +193,6 @@ Dashboard → Logout
 ---
 ## UML Diagram
 ![UML Diagram](https://github.com/saifur552/inventory_management/blob/main/images/uml.png)
+
+## Use Case Diagram
+![Use Case Diagram](https://github.com/saifur552/inventory_management/blob/main/images/usecase.png)
