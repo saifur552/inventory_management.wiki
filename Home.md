@@ -192,4 +192,5 @@ Dashboard → Logout
 
 ---
 ## UML Diagram
-![UML Diagram](E:\New folder\inventory_management\uml_diagram.png)
+![UML Diagram](assets/uml_diagram.png)
+
