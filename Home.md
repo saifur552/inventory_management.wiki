@@ -3,7 +3,7 @@
 
 
 ## 🏷️ **Project Title**
-******InventraX – Inventory Management System******
+### ******InventraX – Inventory Management System******
 
 ---
 
@@ -167,12 +167,6 @@ Dashboard → Logout
 - **Sounds:** 
   - Short exit sound when logged out
 
----
-
-## ⚙️ **Usage / Mechanics**
-(… তোমার usage section এখানে 그대로 থাকবে …)
-
----
 
 ## 🖼️ **Assets Needed**
 
