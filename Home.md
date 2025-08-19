@@ -1,6 +1,5 @@
 # 📦 Inventory Management System
-![Image Title](https://github.com/username/repo/wiki/images/
-<img width="236" height="213" alt="download (1)" src="https://github.com/user-attachments/assets/3deb111c-b0e3-45c3-9535-2c755bac0afe" />
+![InventraX](<img width="236" height="213" alt="download (1)" src="https://github.com/user-attachments/assets/3deb111c-b0e3-45c3-9535-2c755bac0afe" />
 .png)
 
 
