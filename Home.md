@@ -24,7 +24,7 @@
 ---
 
 ## 🎯 Overview of the project.
-The main objective of the *Inventory Management System (InventraX)* is to design and implement a software solution that:
+*Inventory Management System (InventraX)* is to design and implement a software solution that:
 
 - Simplifies and automates **inventory tracking**.  
 - Provides role-based access for **Admin, Employees, and Suppliers**.  
@@ -212,7 +212,7 @@ Each role interacts with different modules of the system. The mechanics are as f
 
 ---
 
-## 6. Assets Needed
+## Assets Needed
 
 **Images/Graphics:**
 - Application logo (InventraX branding)
