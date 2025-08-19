@@ -97,4 +97,70 @@ Dashboard → Product → [Add/Edit/Delete/Category]
 Dashboard → Billing → [Cart → Bill Calculation → Invoice → Print] 
 Dashboard → Logout
 
+## 5. Usage / Mechanics
+
+The system supports multiple user roles such as **Admin**, **Employee**, **Supplier**, and **Salesperson**.  
+Each role interacts with different modules of the system. The mechanics are as follows:
+
+- **User Login & Authentication:**
+  - Users (admin, employees, suppliers) log in with valid credentials.
+  - If credentials are valid → Redirect to their respective dashboard.
+  - If invalid → Show error message with retry option.
+  - Password recovery available via OTP (sent to email/phone).
+
+- **Employee Management:**
+  - Admin can add, edit, delete, and search employees.
+  - Employee Dashboard displays all employee details.
+  - Events such as updating details trigger a success message.
+
+- **Supplier Management:**
+  - Admin can add, update, delete supplier profiles.
+  - Supplier Dashboard shows supplier details.
+  - Searching by invoice number helps quick access.
+
+- **Product & Category Management:**
+  - Admin adds/edit/deletes products and categories.
+  - Products searchable by name or category.
+  - Product Dashboard shows stock levels and product details.
+  - Deleting obsolete products triggers confirmation.
+
+- **Billing & Sales:**
+  - Salesperson creates invoices by selecting products from the product list.
+  - Products are added to a **Cart**.
+  - Cart supports updates (add/remove items, quantity adjustments).
+  - System automatically calculates total price, tax, and discount.
+  - Salesperson generates bill → Invoice is finalized.
+  - Option to print invoice as a physical copy for the customer.
+
+- **Logout:**
+  - Any user can log out.
+  - Session ends and system redirects back to login screen.
+
+👉 Each of these actions triggers events (like messages, invoice generation, cart update) supported by **rules**, **validations**, and optional **visual or sound feedback**.
+
+---
+
+## 6. Assets Needed
+
+**Images/Graphics:**
+- Application logo (InventraX branding)
+- Dashboard backgrounds (Admin, Employee, Supplier, Salesperson)
+- Icons:
+  - Login / Logout
+  - Add, Edit, Delete, Search
+  - Employee & Supplier profiles
+  - Products & Categories
+  - Cart, Invoice, Print
+- Invoice template design
+- Error/Success icons (e.g., red cross, green tick)
+
+**Sounds:**
+- Button click sound (for navigation & form submission)
+- Notification alert (for OTP received, errors, or updates)
+- Success sound (for invoice generation, successful login, profile update)
+- Error alert (for invalid login, product not found, stock unavailable)
+- Optional soft background music for dashboard/home screen
+
+---
+
  
