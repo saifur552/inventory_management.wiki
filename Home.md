@@ -1,5 +1,6 @@
 # 📦 **Inventory Management System**
-<img width="400" height="400" alt="inventrax" src="https://github.com/user-attachments/assets/3deb111c-b0e3-45c3-9535-2c755bac0afe" />
+![InventraX Logo](https://github.com/user-attachments/assets/3deb111c-b0e3-45c3-9535-2c755bac0afe)
+
 
 
 ## 🏷️ **Project Title**
