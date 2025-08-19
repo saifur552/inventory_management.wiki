@@ -1,5 +1,5 @@
 # 📦 **Inventory Management System**
-![InventraX Logo](https://github.com/user-attachments/assets/3deb111c-b0e3-45c3-9535-2c755bac0afe)
+![Inventrax](https://github.com/saifur552/inventory_management/blob/main/images/inventrax.png)
 
 
 
