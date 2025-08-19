@@ -192,5 +192,4 @@ Dashboard → Logout
 
 ---
 ## UML Diagram
-![UML Diagram](assets/uml_diagram.png)
-
+![UML Diagram](https://github.com/saifur552/inventory_management/blob/main/images/uml.png)
