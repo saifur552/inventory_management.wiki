@@ -33,7 +33,6 @@ The main objective of the *Inventory Management System (InventraX)* is to design
 - Ensures **scalability** and **usability** for real-world business operations.  
 - Improves accuracy, reduces manual effort, and enhances decision-making through digital inventory control. 
 
-# InventraX – Inventory & Employee Management System
 
 ## Project Flow Screens and Flow
 
