@@ -97,9 +97,9 @@ Dashboard → Product → [Add/Edit/Delete/Category]
 Dashboard → Billing → [Cart → Bill Calculation → Invoice → Print] 
 Dashboard → Logout
 
-# InventraX – Inventory & Employee Management System
 
-## 4. User Interface (UI Details)
+
+##  User Interface (UI Details)
 
 ### Login Screen
 - **Visuals:** 
@@ -169,7 +169,7 @@ Dashboard → Logout
   - Short exit sound when logged out
 
 
-## 5. Usage / Mechanics
+## Usage / Mechanics
 
 The system supports multiple user roles such as **Admin**, **Employee**, **Supplier**, and **Salesperson**.  
 Each role interacts with different modules of the system. The mechanics are as follows:
