@@ -90,4 +90,12 @@ The main objective of the *Inventory Management System (InventraX)* is to design
 
 ### 7. Logout
 - **Action:** Redirects to Login screen after confirmation
+
+Login → Dashboard 
+Dashboard → Employee → [Add/Edit/Delete/Search] 
+Dashboard → Supplier → [Add/Edit/Delete/Search] 
+Dashboard → Product → [Add/Edit/Delete/Category] 
+Dashboard → Billing → [Cart → Bill Calculation → Invoice → Print] 
+Dashboard → Logout
+
  
