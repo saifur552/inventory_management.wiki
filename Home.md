@@ -1,7 +1,7 @@
 # 📦 Inventory Management System
 
 <p align="center">
-  <img src="assets/logo.png" alt="InventraX Logo" width="300"/>
+  <img src="assets/logo.jpg" alt="InventraX Logo" width="300"/>
 </p>
 
 
