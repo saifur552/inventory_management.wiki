@@ -1,6 +1,9 @@
 # 📦 Inventory Management System
 
-![InventraX Logo](eee00fff-a8b9-4422-a556-22bc5f224422.png)
+<p align="center">
+  <img src="assets/logo.png" alt="InventraX Logo" width="300"/>
+</p>
+
 
 ## 📌 Project Title
 **InventraX – Inventory Management System**
