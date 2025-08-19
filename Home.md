@@ -190,3 +190,4 @@ Dashboard → Logout
 - Optional soft background music for dashboard/home screen
 
 ---
+![InventraX Screenshot](image.png)
