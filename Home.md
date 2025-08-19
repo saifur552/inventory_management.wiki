@@ -23,7 +23,7 @@
 
 ---
 
-## 🎯 Objective
+## 🎯 Overview of the project.
 The main objective of the *Inventory Management System (InventraX)* is to design and implement a software solution that:
 
 - Simplifies and automates **inventory tracking**.  
@@ -208,7 +208,7 @@ Each role interacts with different modules of the system. The mechanics are as f
   - Any user can log out.
   - Session ends and system redirects back to login screen.
 
-👉 Each of these actions triggers events (like messages, invoice generation, cart update) supported by **rules**, **validations**, and optional **visual or sound feedback**.
+
 
 ---
 
