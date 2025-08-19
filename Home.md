@@ -97,6 +97,78 @@ Dashboard → Product → [Add/Edit/Delete/Category]
 Dashboard → Billing → [Cart → Bill Calculation → Invoice → Print] 
 Dashboard → Logout
 
+# InventraX – Inventory & Employee Management System
+
+## 4. User Interface (UI Details)
+
+### Login Screen
+- **Visuals:** 
+  - Two input fields (Username, Password)
+  - Login button
+  - Forgot Password link
+- **Sounds:** 
+  - Button click sound on Login
+  - Error alert sound if login fails
+
+---
+
+### Dashboard
+- **Visuals:** 
+  - Tiles/cards for each module (Employee, Supplier, Product, Billing)
+  - Sidebar navigation
+- **Sounds:** 
+  - Soft notification when a module tile is clicked
+
+---
+
+### Employee Management Screen
+- **Visuals:** 
+  - Form fields: Employee ID, Name, Contact, Email
+  - Table showing employee list
+- **Sounds:** 
+  - Confirmation “ding” sound after successful Add/Edit/Delete
+
+---
+
+### Supplier Management Screen
+- **Visuals:** 
+  - Form with supplier details (Name, Contact, Invoice No)
+  - Table of suppliers
+- **Sounds:** 
+  - Alert sound if deleting a supplier
+  - Success sound on update
+
+---
+
+### Product Management Screen
+- **Visuals:** 
+  - Form for product details: Name, Category, Price, Stock
+  - Buttons: Add Product, Edit Product, Delete Product
+  - Category Management section
+- **Sounds:** 
+  - Notification sound when product is added or stock updated
+
+---
+
+### Billing & Sales Screen
+- **Visuals:** 
+  - Product list with “Add to Cart” buttons
+  - Cart view on side
+  - Total Calculation box
+  - Invoice preview popup with “Print” option
+- **Sounds:** 
+  - Click sound when adding to cart
+  - Cash register sound when generating invoice
+
+---
+
+### Logout
+- **Visuals:** 
+  - Confirmation dialog box (“Are you sure you want to logout?”)
+- **Sounds:** 
+  - Short exit sound when logged out
+
+
 ## 5. Usage / Mechanics
 
 The system supports multiple user roles such as **Admin**, **Employee**, **Supplier**, and **Salesperson**.  
