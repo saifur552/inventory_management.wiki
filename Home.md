@@ -1,9 +1,6 @@
 # 📦 Inventory Management System
 
-<p align="center">
-  <img src="assets/logo.png" alt="InventraX Logo" width="300"/>
-</p>
-
+![InventraX Logo](eee00fff-a8b9-4422-a556-22bc5f224422.png)
 
 ## 📌 Project Title
 **InventraX – Inventory Management System**
@@ -31,4 +28,64 @@ The main objective of the *Inventory Management System (InventraX)* is to design
 - Provides role-based access for **Admin, Employees, and Suppliers**.  
 - Supports efficient **billing and sales management**.  
 - Ensures **scalability** and **usability** for real-world business operations.  
-- Improves accuracy, reduces manual effort, and enhances decision-making through digital inventory control.  
+- Improves accuracy, reduces manual effort, and enhances decision-making through digital inventory control. 
+
+# InventraX – Inventory & Employee Management System
+
+## Project Flow Screens and Flow
+
+### 1. Login Screen
+- **Action:** User enters username and password.
+- **Flow:**
+  - If login successful → **Dashboard**
+  - If login fails → **Error message** displayed
+
+---
+
+### 2. Dashboard
+- **Description:** Displays shortcuts to all modules.
+- **Modules:**
+  - Employee Management
+  - Supplier Management
+  - Product Management
+  - Billing & Sales
+- **Notes:** User role controls visibility (e.g., Salesperson only sees Billing).
+
+---
+
+### 3. Employee Management
+- **Options:** Add, Edit, Delete, Search Employee
+- **Flow:**  
+  `Dashboard → Employee Management → Action → Confirmation`
+
+---
+
+### 4. Supplier Management
+- **Options:** Add, Edit, Delete, Search Supplier
+- **Flow:**  
+  `Dashboard → Supplier Management → Action → Confirmation`
+
+---
+
+### 5. Product Management
+- **Options:** Add Product, Edit Product, Delete Product, Search Product, Category Management
+- **Flow:**  
+  `Dashboard → Product Management → Action → Updated List`
+
+---
+
+### 6. Billing & Sales
+- **Subscreens:** 
+  1. Product List
+  2. Add to Cart
+  3. Bill Calculation
+  4. Generate Invoice
+  5. Print Invoice
+- **Flow:**  
+  `Dashboard → Billing & Sales → Cart → Invoice → Print → Back to Dashboard`
+
+---
+
+### 7. Logout
+- **Action:** Redirects to Login screen after confirmation
+ 
