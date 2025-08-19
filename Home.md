@@ -1,5 +1,6 @@
-
 # 📦 Inventory Management System
+
+![InventraX Logo](eee00fff-a8b9-4422-a556-22bc5f224422.png)
 
 ## 📌 Project Title
 **InventraX – Inventory Management System**
@@ -28,5 +29,3 @@ The main objective of the *Inventory Management System (InventraX)* is to design
 - Supports efficient **billing and sales management**.  
 - Ensures **scalability** and **usability** for real-world business operations.  
 - Improves accuracy, reduces manual effort, and enhances decision-making through digital inventory control.  
-
----
